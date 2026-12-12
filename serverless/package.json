@@ -1,6 +1,9 @@
 {
     "overrides": {
         "@xmldom/xmldom": "^0.8.15",
+        "exceljs": {
+            "unzipper": "^0.12.5"
+        },
         "flatted": "^3.4.2",
         "handlebars": "^4.7.10",
         "rimraf@5": {
