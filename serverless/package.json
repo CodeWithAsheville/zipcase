@@ -46,7 +46,7 @@
         "cheerio": "^1.2.0",
         "exceljs": "^4.4.0",
         "humanparser": "^2.7.0",
-        "mammoth": "^1.11.0",
+        "mammoth": "^1.12.3",
         "pdf-parse": "^1.1.1",
         "jose": "^5.10.0",
         "tough-cookie": "^5.1.2",
